@@ -36,7 +36,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-green-50 to-green-100 dark:from-black dark:to-zinc-900">
-      {/* Header / Banner - same as your screenshot */}
+      {}
       <header className="bg-gradient-to-r from-green-400 to-lime-500 text-white">
         <nav className="flex justify-between items-center px-8 py-4">
           <div className="flex items-center">
@@ -52,14 +52,14 @@ export default function Home() {
         </nav>
       </header>
 
-      {/* Main Banner */}
+      {}
       <section className="bg-green-200 py-20 text-center">
         <h2 className="text-5xl font-bold mb-4 text-green-800">
           Enjoy rich flavor and freshness
         </h2>
         <p className="text-xl mb-8">We got your cravings covered!</p>
 
-        {/* Images - kung naa ka sa public/ folder, gamit ni */}
+        {}
         <div className="flex justify-center gap-8">
           <Image src="/fries.png" alt="Fries" width={200} height={200} className="rounded-lg" />
           <Image src="/burger.png" alt="Burger" width={300} height={200} className="rounded-lg" />
@@ -76,7 +76,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Menu Section */}
+      {}
       <section className="py-16 px-8 max-w-6xl mx-auto">
         <h2 className="text-4xl font-bold text-center mb-12">Best Seller</h2>
 
